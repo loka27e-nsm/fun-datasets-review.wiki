@@ -1,4 +1,4 @@
-## Pokedex Dataset
+## Pokedex Dataset (Having Fun)
 
 ### Which type is the best?
 First looking at this, I'd always had the assumption that dragon types were superior to other types. To test this I just pulled the total average of each of the types and laid them side by side. As expected Dragon types were superior by far, with steel being a close second. However, a limitation with this is that the sp_def and sp_atk can inflate stats, like the steel types would have high of both defenses and this would inflate how good they really are. Future analysis can focus on remedying this limitation
@@ -16,6 +16,3 @@ Looking at the type frequencies presented some new information. It wasn't shocki
 It was clear before the calculations were ran that weight and height would have a positive correlations on many things. However I did originally assume a higher weight would equate to a lower speed. However, a limitation is that legendaries and mythicals skew this a lot which might've resulted in a graph different than my hypothesis. Future analysis can focus on density as well, as a higher height obviously correlates to a higher weight, and higher height = higher speed. If we focused on density, the weight one would be more accurate
 
 <img width="900" height="270" alt="Weight vs Stats" src="https://github.com/user-attachments/assets/5d65922e-2a8b-4a0c-8a6d-d61a20e3f834" />
-
-
-## Water Quality Dataset
