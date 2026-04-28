@@ -15,9 +15,7 @@ Looking at the type frequencies presented some new information. It wasn't shocki
 ### How do Weight and Height impact different statistics?
 It was clear before the calculations were ran that weight and height would have a positive correlations on many things. However I did originally assume a higher weight would equate to a lower speed. However, a limitation is that legendaries and mythicals skew this a lot which might've resulted in a graph different than my hypothesis. Future analysis can focus on density as well, as a higher height obviously correlates to a higher weight, and higher height = higher speed. If we focused on density, the weight one would be more accurate
 
-<img width="327" height="244" alt="Height vs Stats" src="https://github.com/user-attachments/assets/4d413503-0b2a-4f00-b010-d9c2af0f86f3" />
-
-<img width="300" height="90" alt="Weight vs Stats" src="https://github.com/user-attachments/assets/5d65922e-2a8b-4a0c-8a6d-d61a20e3f834" />
+<img width="900" height="270" alt="Weight vs Stats" src="https://github.com/user-attachments/assets/5d65922e-2a8b-4a0c-8a6d-d61a20e3f834" />
 
 
 ## Water Quality Dataset
