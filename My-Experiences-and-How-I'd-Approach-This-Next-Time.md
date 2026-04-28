@@ -9,7 +9,7 @@ First looking at this, I'd always had the assumption that dragon types were supe
 ### What types appear the most frequently?
 Looking at the type frequencies presented some new information. It wasn't shocking to see the 3 main types near the top but the shock was in the water type being leagues ahead when normal assumptions would presume the Normal types would be the most frequent. Its also a shock that the dragon types are not the rarest when I'd originally assumed so. However, if we excluded legendaries and mythicals from these comparisons, it'd likely look much more different when it comes to dragon types. The water types are the most abundant probably because all the land types are split into many wheres water pokemon have just one or two types
 
-<img width="281" height="254" alt="TypeFrequency" src="https://github.com/user-attachments/assets/af867dee-29ee-45bd-be5f-8278645d1b2c" />
+<img width="800" height="700" alt="TypeFrequency" src="https://github.com/user-attachments/assets/af867dee-29ee-45bd-be5f-8278645d1b2c" />
 
 
 ### How do Weight and Height impact different statistics?
