@@ -2,6 +2,9 @@
 
 [Back](https://github.com/loka27e-nsm/fun-datasets-review)
 
+
+***
+
     ### 🐉 Which type is the best?
 First looking at this, I'd always had the assumption that dragon types were superior to other types. To test this I just pulled the total average of each of the types and laid them side by side. As expected Dragon types were superior by far, with steel being a close second. However, a limitation with this is that the sp_def and sp_atk can inflate stats, like the steel types would have high of both defenses and this would inflate how good they really are. Future analysis can focus on remedying this limitation
 
