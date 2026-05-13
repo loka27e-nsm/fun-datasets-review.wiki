@@ -10,12 +10,14 @@ First looking at this, I'd always had the assumption that dragon types were supe
 
 <img width="1000" height="500" alt="TypePoints" src="https://github.com/user-attachments/assets/3a0b4fa3-a658-4053-a442-da46d70b9293" />
 
+***
 
     ### 🌊 What types appear the most frequently?
 Looking at the type frequencies presented some new information. It wasn't shocking to see the 3 main types near the top but the shock was in the water type being leagues ahead when normal assumptions would presume the Normal types would be the most frequent. Its also a shock that the dragon types are not the rarest when I'd originally assumed so. However, if we excluded legendaries and mythicals from these comparisons, it'd likely look much more different when it comes to dragon types. The water types are the most abundant probably because all the land types are split into many wheres water pokemon have just one or two types
 
 <img width="800" height="700" alt="TypeFrequency" src="https://github.com/user-attachments/assets/af867dee-29ee-45bd-be5f-8278645d1b2c" />
 
+***
 
     ### 🪨 How do Weight and Height impact different statistics?
 It was clear before the calculations were ran that weight and height would have a positive correlations on many things. However I did originally assume a higher weight would equate to a lower speed. However, a limitation is that legendaries and mythicals skew this a lot which might've resulted in a graph different than my hypothesis. Future analysis can focus on density as well, as a higher height obviously correlates to a higher weight, and higher height = higher speed. If we focused on density, the weight one would be more accurate
